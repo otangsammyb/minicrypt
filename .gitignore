@@ -1,0 +1,15 @@
+# Ignore the log file (contains your private activity)
+minicrypt.log
+
+# Ignore Python temporary files
+__pycache__/
+*.pyc
+
+# Ignore the build folders from PyInstaller
+build/
+dist/
+*.spec
+
+# Ignore Virtual Environments
+venv/
+.env

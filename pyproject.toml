@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minicrypt"
+version = "1.0.0"
+description = "A leveled-up crypto library"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["core"]
